@@ -66,11 +66,11 @@ public class PlayerHealth : MonoBehaviour
     private void Start()
     {
         // TODO: Set the player's current health to their maximum health.
-
+        currentHP = maxHP;
 
 
         // TODO: Print the player's starting health to the Console.
-
+        Debug.Log("Player's Current health is " + currentHP);
 
 
         if (movement == null)
@@ -138,7 +138,7 @@ public class PlayerHealth : MonoBehaviour
             DebugHeal();
         }
     }
-
+    // This function sets the health bar when play is started.
     private void SetupHealthUI()
     {
         if (useHealthSlider == true && healthSlider != null)
@@ -146,22 +146,22 @@ public class PlayerHealth : MonoBehaviour
             healthSlider.minValue = 0;
 
             // TODO: Set the slider's maximum value to the player's maximum health.
-            healthSlider.maxValue = 0;
+            healthSlider.maxValue = maxHP;
 
             // TODO: Set the slider's current value to the player's current health.
-            healthSlider.value = 0;
+            healthSlider.value = currentHP;
         }
     }
-
+    // This Function updates the health values during runtime
     private void UpdateHealthUI()
     {
         if (useHealthSlider == true && healthSlider != null)
         {
             // TODO: Set the slider's maximum value to the player's maximum health.
-            healthSlider.maxValue = 0;
+            healthSlider.maxValue = maxHP;
 
             // TODO: Set the slider's current value to the player's current health.
-            healthSlider.value = 0;
+            healthSlider.value = currentHP;
         }
 
         if (useHealthText == true && healthText != null)
@@ -175,13 +175,13 @@ public class PlayerHealth : MonoBehaviour
         // TODO: Give damageAmount a random value between
         // minimumDebugDamage and maximumDebugDamage.
         // Include both the minimum and maximum values.
-        int damageAmount = 0;
+        int damageAmount = Random.Range(minimumDebugDamage,maximumDebugDamage+1);
 
 
 
         // TODO: Print the randomly generated damage amount to the Console.
 
-
+        Debug.Log("Debug damage amount is " + damageAmount);
 
         TakeDamage(damageAmount);
     }
@@ -191,13 +191,13 @@ public class PlayerHealth : MonoBehaviour
         // TODO: Give healAmount a random value between
         // minimumDebugHeal and maximumDebugHeal.
         // Include both the minimum and maximum values.
-        int healAmount = 0;
+        int healAmount = Random.Range(minimumDebugHeal,maximumDebugDamage+1);
 
 
 
         // TODO: Print the randomly generated healing amount to the Console.
 
-
+        Debug.Log("Debug heal amount is " + healAmount);
 
         Heal(healAmount);
     }
@@ -211,17 +211,19 @@ public class PlayerHealth : MonoBehaviour
 
         // TODO: Subtract the damage amount from the player's current health.
 
-
+        currentHP -= amount;
 
         // TODO: Check whether the player's health is below zero.
         // If it is, set the player's health to zero.
 
-
-
+        if (currentHP < 0)
+        {
+            currentHP = 0;
+        }
         // TODO: If debug logs are enabled, print the amount of damage taken
         // and the player's current health.
 
-
+        Debug.Log(" Damage taken was " + amount + " Current health is " + currentHP);
 
         UpdateHealthUI();
         PlayDamageSound();
@@ -246,18 +248,20 @@ public class PlayerHealth : MonoBehaviour
 
         // TODO: Add the healing amount to the player's current health.
 
-
+        currentHP += amount;
 
         // TODO: Check whether the player's health is greater than maxHP.
         // If it is, set it back to maxHP.
 
-
+        if (currentHP > maxHP)
+        {
+            currentHP = maxHP;
+        }
 
         // TODO: If debug logs are enabled, print the amount healed
         // and the player's current health.
 
-
-
+        Debug.Log("Health gained is " + amount + " Current HP is " + currentHP);
         UpdateHealthUI();
         PlayHealSound();
     }
