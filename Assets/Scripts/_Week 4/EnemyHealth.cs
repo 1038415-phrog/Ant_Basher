@@ -259,7 +259,7 @@ public class EnemyHealth : MonoBehaviour
         // TODO: If debug logs are enabled,
         // print that the enemy has died.
 
-        if(showDebugLogs = true)
+        if(showDebugLogs == true)
         {
             Debug.Log("Enemy got shit blown smoove off");
         }

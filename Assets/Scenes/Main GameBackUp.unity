@@ -280,9 +280,21 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1453775657}
     - target: {fileID: 5232989873491534599, guid: 5321946108876674e969b3bfb89c0b53, type: 3}
+      propertyPath: m_Size.x
+      value: 0.87
+      objectReference: {fileID: 0}
+    - target: {fileID: 5232989873491534599, guid: 5321946108876674e969b3bfb89c0b53, type: 3}
+      propertyPath: m_Size.y
+      value: 1.73
+      objectReference: {fileID: 0}
+    - target: {fileID: 5232989873491534599, guid: 5321946108876674e969b3bfb89c0b53, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: -2510476293373519475, guid: aac1ef31591ec0546b1734e4e4a71c09, type: 3}
+      objectReference: {fileID: -2510476293373519475, guid: 56d944ab5f074624bbe6b024ac1e6582, type: 3}
+    - target: {fileID: 5232989873491534599, guid: 5321946108876674e969b3bfb89c0b53, type: 3}
+      propertyPath: m_WasSpriteAssigned
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5665016833282624604, guid: 5321946108876674e969b3bfb89c0b53, type: 3}
       propertyPath: m_Interpolate
       value: 1
@@ -647,7 +659,7 @@ SpriteRenderer:
   m_Size: {x: 0.87, y: 1.73}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
 --- !u!4 &870294807
