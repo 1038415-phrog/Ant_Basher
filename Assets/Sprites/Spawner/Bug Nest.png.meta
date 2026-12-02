@@ -1,19 +1,19 @@
 fileFormatVersion: 2
-guid: 56d944ab5f074624bbe6b024ac1e6582
+guid: 774db576038c1984f90dc9f4efabb9f4
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -2510476293373519475
-    second: New Piskel_0
+      213: 8887200923507377818
+    second: Bug Nest_0
   - first:
-      213: 627625725489826318
-    second: New Piskel_1
+      213: 718694535602944967
+    second: Bug Nest_1
   - first:
-      213: 6338068570567419226
-    second: New Piskel_2
+      213: 4925069622184206809
+    second: Bug Nest_2
   - first:
-      213: -4309738878335270719
-    second: New Piskel_3
+      213: 7113941859404061502
+    second: Bug Nest_3
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -148,13 +148,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: New Piskel_0
+      name: Bug Nest_0
       rect:
         serializedVersion: 2
-        x: 211
-        y: 304
-        width: 87
-        height: 173
+        x: 65
+        y: 181
+        width: 123
+        height: 31
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -163,20 +163,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d899e6cbc1ff82dd0800000000000000
-      internalID: -2510476293373519475
+      spriteID: a964e2d472ea55b70800000000000000
+      internalID: 8887200923507377818
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New Piskel_1
+      name: Bug Nest_1
       rect:
         serializedVersion: 2
-        x: 691
-        y: 307
-        width: 87
-        height: 170
+        x: 303
+        y: 181
+        width: 125
+        height: 40
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -185,20 +185,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e0ac7b3a546c5b800800000000000000
-      internalID: 627625725489826318
+      spriteID: 7cbb0a05fd059f900800000000000000
+      internalID: 718694535602944967
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New Piskel_2
+      name: Bug Nest_2
       rect:
         serializedVersion: 2
-        x: 211
-        y: 37
-        width: 87
-        height: 170
+        x: 63
+        y: 46
+        width: 125
+        height: 54
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -207,20 +207,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a552dbec8c755f750800000000000000
-      internalID: 6338068570567419226
+      spriteID: 9d16b5c2abc595440800000000000000
+      internalID: 4925069622184206809
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New Piskel_3
+      name: Bug Nest_3
       rect:
         serializedVersion: 2
-        x: 691
-        y: 39
-        width: 87
-        height: 168
+        x: 290
+        y: 46
+        width: 147
+        height: 57
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -229,8 +229,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 1c0c22af25bb034c0800000000000000
-      internalID: -4309738878335270719
+      spriteID: e3b9f8a0e6cc9b260800000000000000
+      internalID: 7113941859404061502
       vertices: []
       indices: 
       edges: []
@@ -249,10 +249,10 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      New Piskel_0: -2510476293373519475
-      New Piskel_1: 627625725489826318
-      New Piskel_2: 6338068570567419226
-      New Piskel_3: -4309738878335270719
+      Bug Nest_0: 8887200923507377818
+      Bug Nest_1: 718694535602944967
+      Bug Nest_2: 4925069622184206809
+      Bug Nest_3: 7113941859404061502
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
