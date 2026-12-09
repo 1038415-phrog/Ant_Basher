@@ -9,7 +9,8 @@ public class EnemySpawner : MonoBehaviour
     [Header("Spawner Settings")]
     public GameObject enemyPrefab;
     public float spawnInterval = 2f;
-    public float spawnRadius = 8f;
+    public float spawnRadius = 0f;
+      
 
     [Header("Animation")]
     public Animator animator;
@@ -282,7 +283,7 @@ public class EnemySpawner : MonoBehaviour
 
         // TODO: Calculate the final spawn position using
         // this GameObject's position and randomOffset.
-        Vector3 spawnPosition = new Vector3(0, 0, 0);
+        Vector3 spawnPosition = transform.position + (Vector3)randomOffset;
 
 
 
