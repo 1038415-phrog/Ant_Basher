@@ -1,49 +1,25 @@
 fileFormatVersion: 2
-guid: 27c6c158375422d47af2058a33996836
+guid: 2add152a82a22af4d865f3a42a59a562
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -2910323598088949028
-    second: Flamethrower_0
+      213: 2341292295155583429
+    second: Ant Lazer_0
   - first:
-      213: 6824603056107053843
-    second: Flamethrower_1
+      213: 3092141265901147499
+    second: Ant Lazer_1
   - first:
-      213: -4683294985269601323
-    second: Flamethrower_2
+      213: -8859239981024555387
+    second: Ant Lazer_2
   - first:
-      213: -3286004492041162129
-    second: Flamethrower_3
+      213: -4826308228907156251
+    second: Ant Lazer_3
   - first:
-      213: 8065568421865031422
-    second: Flamethrower_4
+      213: -8277569498057699167
+    second: Ant Lazer_4
   - first:
-      213: 1023486505467385981
-    second: Flamethrower_5
-  - first:
-      213: 3154590345846357104
-    second: Flamethrower_6
-  - first:
-      213: 3300524574760673161
-    second: Flamethrower_7
-  - first:
-      213: 3039854732311507891
-    second: Flamethrower_8
-  - first:
-      213: -3565195180161144347
-    second: Flamethrower_9
-  - first:
-      213: 602647981291955268
-    second: Flamethrower_10
-  - first:
-      213: -8542361799143209556
-    second: Flamethrower_11
-  - first:
-      213: -7973989725526608864
-    second: Flamethrower_12
-  - first:
-      213: -4781714194483492031
-    second: Flamethrower_13
+      213: -3713307339473437543
+    second: Ant Lazer_5
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -135,154 +111,137 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: Android
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: WebGL
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: WindowsStoreApps
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Flamethrower_0
+      name: Ant Lazer_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 315
-        width: 149
-        height: 43
+        x: 3
+        y: 319
+        width: 234
+        height: 50
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: cd2b87a6b147c97d0800000000000000
-      internalID: -2910323598088949028
+      spriteID: 5c98b1010f0fd7020800000000000000
+      internalID: 2341292295155583429
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Flamethrower_1
+      name: Ant Lazer_1
       rect:
         serializedVersion: 2
-        x: 239
-        y: 309
-        width: 170
-        height: 53
+        x: 243
+        y: 319
+        width: 234
+        height: 50
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 3136e4c325cd5be50800000000000000
-      internalID: 6824603056107053843
+      spriteID: b655d55391e79ea20800000000000000
+      internalID: 3092141265901147499
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Flamethrower_2
+      name: Ant Lazer_2
       rect:
         serializedVersion: 2
-        x: 0
-        y: 150
-        width: 167
-        height: 102
+        x: 3
+        y: 184
+        width: 234
+        height: 50
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ef68fd81fb7aeef60800000000000000
-      internalID: 8065568421865031422
+      spriteID: 58ec71fec28ad0580800000000000000
+      internalID: -8859239981024555387
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Flamethrower_3
+      name: Ant Lazer_3
       rect:
         serializedVersion: 2
-        x: 247
-        y: 153
-        width: 162
-        height: 97
+        x: 243
+        y: 184
+        width: 234
+        height: 50
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 07c7c00b43b57cb20800000000000000
-      internalID: 3154590345846357104
+      spriteID: 5ecb1779c32850db0800000000000000
+      internalID: -4826308228907156251
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Flamethrower_4
+      name: Ant Lazer_4
       rect:
         serializedVersion: 2
-        x: 0
-        y: 10
-        width: 169
-        height: 118
+        x: 3
+        y: 49
+        width: 234
+        height: 50
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 0243f57b792b65190800000000000000
-      internalID: -7973989725526608864
+      spriteID: 1a099a0e56a202d80800000000000000
+      internalID: -8277569498057699167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ant Lazer_5
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 49
+        width: 234
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99cb5d016aea77cc0800000000000000
+      internalID: -3713307339473437543
       vertices: []
       indices: 
       edges: []
@@ -291,7 +250,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: ca9c585d241d01c4e9ce9854dc9aa46b
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -301,18 +260,12 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Flamethrower_0: -2910323598088949028
-      Flamethrower_1: 6824603056107053843
-      Flamethrower_10: 602647981291955268
-      Flamethrower_11: -8542361799143209556
-      Flamethrower_13: -4781714194483492031
-      Flamethrower_2: 8065568421865031422
-      Flamethrower_3: 3154590345846357104
-      Flamethrower_4: -7973989725526608864
-      Flamethrower_5: 1023486505467385981
-      Flamethrower_7: 3300524574760673161
-      Flamethrower_8: 3039854732311507891
-      Flamethrower_9: -3565195180161144347
+      Ant Lazer_0: 2341292295155583429
+      Ant Lazer_1: 3092141265901147499
+      Ant Lazer_2: -8859239981024555387
+      Ant Lazer_3: -4826308228907156251
+      Ant Lazer_4: -8277569498057699167
+      Ant Lazer_5: -3713307339473437543
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
